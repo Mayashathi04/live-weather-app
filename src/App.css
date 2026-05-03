@@ -1,0 +1,109 @@
+/* Container must be a flex column to center the card */
+.weather-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers everything horizontally */
+  justify-content: flex-start;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Updated Main Card for better centering and spacing */
+.main-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  padding: 40px;
+  border-radius: 30px;
+  width: 90%;
+  max-width: 500px;
+  margin: 20px auto; /* Centers the card block */
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Fix for the 29°C text overlapping */
+.temp {
+  font-size: 5rem;
+  font-weight: 600;
+  margin: 15px 0;
+  line-height: 1; /* Prevents overlapping with text below */
+}
+
+.description {
+  font-size: 1.2rem;
+  text-transform: capitalize;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+.extra-info {
+  width: 100%;
+  display: flex;
+  justify-content: space-around; /* Evens out Humidity and Wind labels */
+  margin-top: 10px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.search-box form {
+  display: flex;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px 20px;
+  border-radius: 50px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.search-box input {
+  background: transparent;
+  border: none;
+  color: white;
+  outline: none;
+  width: 200px;
+}
+
+.clock-section {
+  text-align: center;
+  margin: 25px 0;
+}
+
+.live-time {
+  font-size: 3.5rem;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+
+
+.info-item {
+  display: flex;
+  align-items: center; /* Aligns text with icons */
+  gap: 10px;
+  font-size: 1.1rem;
+}
+
+
+
+.forecast-container {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.forecast-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 15px;
+  border-radius: 20px;
+  text-align: center;
+  min-width: 90px;
+}
